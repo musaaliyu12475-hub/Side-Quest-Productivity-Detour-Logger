@@ -5,10 +5,20 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
+[contracts.deadline-dilution-index]
+path = 'contracts/deadline-dilution-index.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.tab-explosion-rate-limiter]
+path = 'contracts/tab-explosion-rate-limiter.clar'
+clarity_version = 3
+epoch = '3.2'
+
 [contracts.yak-shave-depth-oracle]
 path = 'contracts/yak-shave-depth-oracle.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 [repl.analysis]
 passes = ['check_checker']
 
